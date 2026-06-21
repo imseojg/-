@@ -29,7 +29,7 @@ public class MyGuiApp extends JFrame {
         c.setLayout(new BorderLayout());
 
         // [상단] 실시간 롤링 배너
-        bannerLabel = new JLabel("실시간 여행 정보: 전 세계 주요 국가 여행 팁 업데이트 완료! | [환율] 1달러 = 1,370원");
+        bannerLabel = new JLabel("실시간 여행 정보: 전 세계 주요 국가 여행 팁 업데이트 완료! | [환율] 1달러 = 1,570원");
         bannerLabel.setFont(new Font(FONT_NAME, Font.BOLD, 15)); 
         bannerLabel.setOpaque(true);
         bannerLabel.setBackground(POINT_BLUE); 
